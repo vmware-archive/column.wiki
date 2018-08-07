@@ -1,3 +1,3 @@
-Welcome to Column project!
+Welcome to the Column project!
 
-Column provides stable python API for Ansible 2.x. In future, it will also provide RESTful APIs and stateless service to run ansible remotely.
+Column provides a stable programmatic Python API, a RESTful API, and stateless service to access Ansible remotely.
